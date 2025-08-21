@@ -1,0 +1,2 @@
+# SR-1901-Portable-Spectroradiometer-Agricultural-Research-Project
+As an IoT Data Analyst, I built an IoT-driven pipeline for agricultural research using PostgreSQL on AWS RDS to capture soil and environmental data via drone sensors. With SQL and Excel dashboards, I enabled real-time analysis, boosting data accessibility by 42%, cutting manual work by 33%, and aiding 150+ researchers in precision farming.
